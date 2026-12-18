@@ -1,85 +1,78 @@
 ---
-name: Selva Brava — Expéditions naturalistes
+name: SELVA BRAVA — Expéditions fluviales
 version: 1.0
 colors:
-  encre: "#1B231E"        # texte, section Méthode, footer
-  mousse: "#4E5B3A"       # canopée du logo, mois de saison, fonds d'image
-  lichen: "#B9BFA4"       # ombre décalée du formulaire, bande adhésive des fiches
-  carmin: "#9E2B25"       # SEULE couleur d'action (boutons, mot en italique) — survol #7F1F1A
-  ocre-collpa: "#C07F3B"  # accents sur fond sombre, soulignement des liens
-  papier: "#F4F0E6"       # fond principal
-  papier-2: "#EAE4D4"     # section réassurance
-  filet: "#CFC7B2"        # filets fins, bordures de fiches
+  encre: "#0F2627"        # texte, header, footer, section « À bord »
+  fleuve: "#1D4A47"       # tige du logo, fonds de secours des images
+  urucum: "#C4471D"       # SEULE couleur d'action (boutons, numéros) — survol #A33914
+  jaune-heliconia: "#E3B23C" # accents sur fond sombre, focus clavier
+  sable: "#F1EADB"        # fond principal
+  sable-2: "#E6DCC7"      # section réassurance
+  gris: "#5E6B68"         # libellés secondaires
 fonts:
-  titres: "Libre Caslon Display 400 — italique carmin pour le mot fort"
-  texte: "Libre Franklin 400/500, 15–19 px, interlignage 1.65"
-  etiquettes: "Courier Prime, 12–13 px, capitales, espacement 0.06em (étiquettes d'herbier)"
+  titres: "Big Shoulders Display, 800, CAPITALES, interlignage 0.92"
+  libelles: "Big Shoulders Display, 600, capitales, espacement 0.14–0.2em, 13–16 px"
+  texte: "Source Serif 4, 400/600, 17–18 px, interlignage 1.6"
 type-scale:
-  h1: "52 → 118 px"
-  h2: "40 → 84 px"
-  h3: "30 → 44 px"
-  chiffre: "40 → 60 px Caslon"
+  h1: "64 → 176 px (fluide)"
+  h2: "44 → 96 px"
+  h3: "32 → 46 px"
+  chiffre-cle: "44 px"
 spacing:
-  max-width: 1300px
-  marge: "20 → 76 px"
-  section: "80 → 160 px"
-radius: "0 partout, sauf l'arche du hero (forme du logo)"
+  max-width: 1280px
+  marge-laterale: "20 → 80 px"
+  section: "72 → 150 px"
+radius: 2px
 breakpoints: [1024px, 760px]
 ---
 
-# Selva Brava — DESIGN.md (rendu B)
+# SELVA BRAVA — DESIGN.md (rendu A)
 
-## 1. Concept : le carnet du naturaliste
-Le site emprunte les codes d'une **planche d'herbier** et d'un **carnet de terrain** : papier ivoire, étiquettes tapées à la machine (Courier), figures numérotées (« Fig. 1 »), fiches « Spécimen n° 01 », noms latins en italique, calendrier des saisons. Il donne une impression de savoir et de rigueur scientifique, ce qui rassure un public CSP+ exigeant.
-Mots-clés : **observer · nommer · rigueur · patience · respect**.
+## 1. Ambiance
+Une affiche de batelier plutôt qu'une brochure. Le fleuve est le fil conducteur : grandes capitales condensées comme les noms peints sur la coque des bateaux régionaux, photos de lumière rasante sur l'eau, ligne pointillée de l'itinéraire avec ses kilomètres.
+Mots-clés : **fleuve · lenteur · bois · lumière rasante · précision**.
 
-## 2. Ce qu'on s'interdit (marqueurs d'une interface générée par IA)
-- Dégradés violet/bleu, glassmorphism, halos, ombres floues : **interdits**. La seule ombre est **pleine et décalée** (10 px, lichen), comme une feuille posée sur une autre.
-- Coins arrondis et boutons pilule : interdits. **Une seule courbe** dans tout le site, l'arche du hero, qui reprend la forme du logo.
-- Grille de 3 cartes identiques à icônes : interdite. La méthode est une liste numérotée en chiffres romains.
-- Emojis et icônes génériques : interdits. Les pictogrammes sont typographiques (■□, →, +).
-- Textes vagues : interdits. Toujours un fait (36 m, 610 espèces, collpa Chuncho, 8 voyageurs).
-- Symétrie parfaite : la 2e fiche circuit est décalée de 120 px vers le bas.
+## 2. Interdits (pour éviter le « look IA »)
+- Pas de dégradé violet ou bleu, pas de verre dépoli, pas de halo, pas d'ombre portée.
+- Pas de bouton pilule ni de carte arrondie : rayon **2 px maximum**.
+- Pas de grille de 3 cartes identiques à icône ronde, pas d'emoji, pas d'icône générique.
+- Pas de phrase vague : toujours un chiffre ou un lieu (6 cabines, km 62, 10 jours).
+- Les deux circuits sont **décalés en hauteur** (le second descend de 96 px) : jamais de symétrie parfaite.
 
 ## 3. Couleurs
-Une seule couleur d'action : le **carmin** (pigment de la cochenille, utilisé dans les herbiers anciens). L'ocre n'apparaît que sur fond encre. Le mousse est réservé aux données (mois favorables).
-Contrastes : encre/papier 15,2:1 · papier/carmin 6,9:1 · papier/encre 15,2:1.
+Une seule couleur d'action, l'**urucum** (le rouge du roucou, teinture des peuples du fleuve). Le **jaune héliconia** ne sert jamais pour un bouton plein : seulement filets, mots forts sur fond sombre et focus.
+Contrastes vérifiés : encre sur sable 14,6:1 · sable sur encre 14,6:1 · blanc sur urucum 4,6:1.
 
 ## 4. Typographie
-- **Libre Caslon Display** pour les titres et les chiffres, avec un mot en *italique carmin* par titre.
-- **Libre Franklin** pour le texte et les boutons.
-- **Courier Prime** pour toutes les étiquettes (sur-titres, légendes de figure, en-têtes de tableau).
+- Titres : Big Shoulders Display 800, toujours en capitales, mot fort en jaune sur fond sombre.
+- Libellés (kicker, Durée, Effort…) : Big Shoulders 600, capitales espacées, précédés d'un filet de 42 px.
+- Texte : Source Serif 4. Une citation client en italique 24–34 px.
 
 ## 5. Composants
 | Composant | Règle |
 |---|---|
-| Bouton principal | fond carmin, texte papier 15 px, 17 × 26 px, angles droits, flèche → qui glisse au survol |
-| Bouton secondaire | contour encre 1 px, devient plein encre au survol |
-| Lien | souligné ocre 2 px, décalé de 6 px |
-| Étiquette | Courier 12–13 px capitales, gris #5D625A |
-| Fiche circuit (« spécimen ») | fond #FBF8F1, filet 1 px, bande adhésive lichen en haut à gauche, photo 5:4, tableau Durée / Groupe / Effort / Saison, noms latins, accordéon « déroulé jour par jour », prix Caslon 46 px + bouton |
-| Effort | 4 carrés de 10 px, pleins en carmin |
-| Saison | 12 cases J F M A M J J A S O N D, mois favorables en mousse |
-| Accordéon | `<details>`, signe + carmin qui pivote en × |
-| Choix de circuit | deux grandes cases à cocher en contour, pleines en encre une fois choisies |
-| Champ | filet inférieur 1 px, 2 px carmin au focus ou en erreur |
+| Bouton principal | fond urucum, texte blanc capitales 17 px, 18 × 28 px, rayon 2 px, monte de 2 px au survol |
+| Bouton contour (header) | filet jaune 2 px, devient plein jaune au survol |
+| Lien fléché | texte + « → », soulignement jaune 2 px |
+| Kicker | filet 42 px + libellé en capitales espacées |
+| Fiche circuit | photo 4:3, gros numéro 01/02 qui mord sur la photo, tableau Durée / Groupe / Effort / Saison entre deux filets, prix 44 px + bouton |
+| Effort | 4 pastilles ●●○○ en urucum |
+| Ligne du fleuve | tracé SVG pointillé jaune + étapes avec km, filet urucum à gauche |
+| Champ de formulaire | filet inférieur 2 px, pas de cadre, libellé en capitales au-dessus |
 
 ## 6. Zoning de la page d'accueil (tableau du cours)
-1. Header / navbar collant (menu « Menu / Fermer » en Courier sur mobile)
-2. Hero : titre + baseline + photo en arche + 4 chiffres clés
-3. Circuit 1 | Circuit 2 (fiches spécimen côte à côte)
-4. ADN : « On ne visite pas la forêt. On apprend à la lire. » (Observer, Nommer, Transmettre)
-4+1. Réassurance (4 garanties) + témoignage + formulaire « Parler à un naturaliste »
+1. Header / navbar fixe (devient plein au défilement, menu plein écran sur mobile)
+2. Hero : photo plein écran + baseline « Remonter l'Amazonie, pas la survoler. » + 3 chiffres clés
+3. Circuit 1 | Circuit 2 côte à côte
+4. ADN « Le bateau, c'est la maison » + ligne du fleuve
+4+1. Réassurance (4 garanties) + avis + formulaire « Recevoir le carnet de route »
 5. Footer en 4 colonnes
 
 ## 7. Images
-Photos réelles (Unsplash, crédits en pied de page). Sous-bois sombres, faune nette sur fond flou, objets du naturaliste (jumelles, guide). Légère désaturation. Toujours un `alt` descriptif. Dossier `img/`.
+Photos réelles uniquement (Unsplash, crédits en pied de page), lumière rasante, eau très présente, légère désaturation (saturate .85). Dossier `img/`.
 
 ## 8. Ton
-Vouvoiement, précis, presque scientifique mais chaleureux. On nomme les lieux et les espèces. On rassure par la méthode (naturaliste diplômé, téléphone satellite, APST), jamais par « inoubliable » ou « unique ».
+Vouvoiement, phrases courtes, concret. On rassure par les faits (téléphone satellite, évacuation en hydravion, APST), pas par des superlatifs.
 
 ## 9. Parcours de conversion
-Hero (« Choisir mon expédition ») → comparaison des deux fiches spécimen → méthode (preuve d'expertise) → garanties + témoignage → formulaire. Chaque bouton « Recevoir le programme » pré-sélectionne le bon circuit. Le formulaire vérifie le nom et l'e-mail avant d'afficher la confirmation.
-
-## 10. Accessibilité
-Lien d'évitement, focus visible carmin, menu fermable avec Échap, `aria-expanded` sur le burger, libellés sur tous les champs, `prefers-reduced-motion` respecté.
+Hero → choix d'un des deux fleuves → « Le bateau, c'est la maison » → garanties + avis → formulaire. Chaque bouton « Demander le carnet » descend au formulaire avec le bon circuit pré-coché.
