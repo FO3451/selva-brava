@@ -1,78 +1,62 @@
 ---
 name: SELVA BRAVA — Expéditions fluviales
-version: 1.0
+version: 2.0
+direction: "Nuit sur le fleuve : site sombre, cinématographique, photos plein cadre"
 colors:
-  encre: "#0F2627"        # texte, header, footer, section « À bord »
-  fleuve: "#1D4A47"       # tige du logo, fonds de secours des images
-  urucum: "#C4471D"       # SEULE couleur d'action (boutons, numéros) — survol #A33914
-  jaune-heliconia: "#E3B23C" # accents sur fond sombre, focus clavier
-  sable: "#F1EADB"        # fond principal
-  sable-2: "#E6DCC7"      # section réassurance
-  gris: "#5E6B68"         # libellés secondaires
+  nuit: "#0A1617"         # fond de tout le site
+  encre: "#0F2627"        # panneau du formulaire
+  fleuve: "#1D4A47"       # fonds de secours des images
+  sable: "#EDE4D0"        # texte principal
+  jaune-heliconia: "#E3B23C" # accents, bandeau défilant, bande « garanties », focus
+  urucum: "#C4471D"       # SEULE couleur des boutons — survol #A33914
 fonts:
-  titres: "Big Shoulders Display, 800, CAPITALES, interlignage 0.92"
-  libelles: "Big Shoulders Display, 600, capitales, espacement 0.14–0.2em, 13–16 px"
-  texte: "Source Serif 4, 400/600, 17–18 px, interlignage 1.6"
+  titres: "Big Shoulders Display 900, CAPITALES, interlignage 0.86"
+  libelles: "Big Shoulders Display 600, capitales espacées 0.16–0.24em"
+  texte: "Source Serif 4, 400, 17–18 px"
 type-scale:
-  h1: "64 → 176 px (fluide)"
-  h2: "44 → 96 px"
-  h3: "32 → 46 px"
-  chiffre-cle: "44 px"
+  h1: "64 → 200 px"
+  h2: "56 → 150 px"
+  chiffre: "52 px"
 spacing:
-  max-width: 1280px
-  marge-laterale: "20 → 80 px"
-  section: "72 → 150 px"
+  max-width: 1360px
+  marge: "20 → 72 px"
+  section: "80 → 170 px"
 radius: 2px
 breakpoints: [1024px, 760px]
 ---
 
-# SELVA BRAVA — DESIGN.md (rendu A)
+# SELVA BRAVA — DESIGN.md (rendu A, v2)
 
-## 1. Ambiance
-Une affiche de batelier plutôt qu'une brochure. Le fleuve est le fil conducteur : grandes capitales condensées comme les noms peints sur la coque des bateaux régionaux, photos de lumière rasante sur l'eau, ligne pointillée de l'itinéraire avec ses kilomètres.
-Mots-clés : **fleuve · lenteur · bois · lumière rasante · précision**.
+## 1. Direction
+Un film plutôt qu'une brochure. Le site entier est **sombre** (nuit sur le Rio Negro) et laisse parler les **photos plein cadre**. Peu de texte : des titres énormes en capitales condensées, des chiffres, des kilomètres.
+Mots-clés : **fleuve · nuit · cinéma · lenteur · précision**.
 
-## 2. Interdits (pour éviter le « look IA »)
-- Pas de dégradé violet ou bleu, pas de verre dépoli, pas de halo, pas d'ombre portée.
-- Pas de bouton pilule ni de carte arrondie : rayon **2 px maximum**.
-- Pas de grille de 3 cartes identiques à icône ronde, pas d'emoji, pas d'icône générique.
-- Pas de phrase vague : toujours un chiffre ou un lieu (6 cabines, km 62, 10 jours).
-- Les deux circuits sont **décalés en hauteur** (le second descend de 96 px) : jamais de symétrie parfaite.
+## 2. Ce qui la distingue
+- Fond nuit partout, jamais de fond blanc.
+- Typo condensée en capitales (affiche de batelier), aucun serif dans les titres.
+- Une seule respiration claire : la **bande jaune** des garanties et le **bandeau défilant** des noms de fleuves.
 
-## 3. Couleurs
-Une seule couleur d'action, l'**urucum** (le rouge du roucou, teinture des peuples du fleuve). Le **jaune héliconia** ne sert jamais pour un bouton plein : seulement filets, mots forts sur fond sombre et focus.
-Contrastes vérifiés : encre sur sable 14,6:1 · sable sur encre 14,6:1 · blanc sur urucum 4,6:1.
+## 3. Interdits (anti « look IA »)
+Pas de dégradé violet ou bleu, pas de verre dépoli, pas de halo, pas d'ombre portée, pas de bouton pilule, pas de grille de 3 cartes identiques à icône, pas d'emoji, pas de phrase vague.
 
-## 4. Typographie
-- Titres : Big Shoulders Display 800, toujours en capitales, mot fort en jaune sur fond sombre.
-- Libellés (kicker, Durée, Effort…) : Big Shoulders 600, capitales espacées, précédés d'un filet de 42 px.
-- Texte : Source Serif 4. Une citation client en italique 24–34 px.
-
-## 5. Composants
+## 4. Composants
 | Composant | Règle |
 |---|---|
-| Bouton principal | fond urucum, texte blanc capitales 17 px, 18 × 28 px, rayon 2 px, monte de 2 px au survol |
-| Bouton contour (header) | filet jaune 2 px, devient plein jaune au survol |
-| Lien fléché | texte + « → », soulignement jaune 2 px |
-| Kicker | filet 42 px + libellé en capitales espacées |
-| Fiche circuit | photo 4:3, gros numéro 01/02 qui mord sur la photo, tableau Durée / Groupe / Effort / Saison entre deux filets, prix 44 px + bouton |
-| Effort | 4 pastilles ●●○○ en urucum |
-| Ligne du fleuve | tracé SVG pointillé jaune + étapes avec km, filet urucum à gauche |
-| Champ de formulaire | filet inférieur 2 px, pas de cadre, libellé en capitales au-dessus |
+| Hero | photo plein écran, voile sombre en bas et à gauche, titre 200 px, 3 chiffres sous un filet |
+| Bandeau défilant | fond jaune, noms des fleuves en capitales, losanges urucum |
+| Affiche circuit | photo plein cadre 4:5, numéro géant en contour, étiquettes (durée, groupe, effort, saison), prix + bouton ; la 2e affiche descend de 120 px |
+| Itinéraire | 5 photos 3:4 en escalier, ligne pointillée jaune, km en jaune |
+| Mosaïque | 5 photos sur grille de 12 colonnes, espace de 8 px |
+| Garanties | bande jaune, 4 chiffres forts (24 h/24, < 3 h, APST, dès 4) |
+| Témoignage | photo plein cadre, citation en italique 56 px |
+| Formulaire | photo à gauche, panneau encre à droite, choix du circuit en 2 grandes cases (pleines en jaune une fois choisies) |
+| Bouton | urucum, capitales espacées, rayon 2 px, monte de 2 px au survol |
 
-## 6. Zoning de la page d'accueil (tableau du cours)
-1. Header / navbar fixe (devient plein au défilement, menu plein écran sur mobile)
-2. Hero : photo plein écran + baseline « Remonter l'Amazonie, pas la survoler. » + 3 chiffres clés
-3. Circuit 1 | Circuit 2 côte à côte
-4. ADN « Le bateau, c'est la maison » + ligne du fleuve
-4+1. Réassurance (4 garanties) + avis + formulaire « Recevoir le carnet de route »
-5. Footer en 4 colonnes
+## 5. Zoning (tableau du cours)
+1. Header transparent sur le hero, devient nuit au défilement · 2. Hero + baseline + chiffres · 3. Circuit 1 | Circuit 2 · 4. « Le bateau, c'est la maison » + itinéraire + mosaïque · 4+1. Garanties + témoignage + formulaire · 5. Footer 4 colonnes.
 
-## 7. Images
-Photos réelles uniquement (Unsplash, crédits en pied de page), lumière rasante, eau très présente, légère désaturation (saturate .85). Dossier `img/`.
+## 6. Images
+Photos réelles (Unsplash, crédits en pied de page) : lumière rasante, eau, bateaux, communautés. Toujours un `alt` descriptif.
 
-## 8. Ton
-Vouvoiement, phrases courtes, concret. On rassure par les faits (téléphone satellite, évacuation en hydravion, APST), pas par des superlatifs.
-
-## 9. Parcours de conversion
-Hero → choix d'un des deux fleuves → « Le bateau, c'est la maison » → garanties + avis → formulaire. Chaque bouton « Demander le carnet » descend au formulaire avec le bon circuit pré-coché.
+## 7. Ton
+Vouvoiement, phrases très courtes, des faits (6 cabines, km 62, < 3 h).

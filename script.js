@@ -8,4 +8,4 @@ const onScroll=()=>header.classList.toggle('is-solid',scrollY>60);onScroll();add
 document.querySelectorAll('[data-circuit]').forEach(b=>b.addEventListener('click',()=>{const r=document.querySelector(`input[value="${b.dataset.circuit}"]`);if(r)r.checked=true}));
 document.querySelector('.form').addEventListener('submit',e=>{e.preventDefault();e.target.querySelector('.form__ok').hidden=false;e.target.querySelector('button').disabled=true});
 const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('is-in');io.unobserve(x.target)}}),{threshold:.15});
-document.querySelectorAll('.circuit,.bord__text,.bord__fig,.garanties li,.avis,.form').forEach(el=>{el.classList.add('reveal');io.observe(el)});
+document.querySelectorAll('.poster,.voyage li,.trio li,.garanties li,.avis blockquote,.form').forEach(el=>{el.classList.add('reveal');io.observe(el)});

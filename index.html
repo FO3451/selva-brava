@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SELVA BRAVA · Expéditions fluviales en Amazonie</title>
-<meta name="description" content="Deux expéditions fluviales en Amazonie brésilienne, à bord d'un bateau de 6 cabines : l'archipel des Anavilhanas et la forêt inondée de Mamirauá. Petits groupes, guides naturalistes.">
+<meta name="description" content="Deux expéditions fluviales en Amazonie brésilienne, à bord d'un bateau de 6 cabines : l'archipel des Anavilhanas et la forêt inondée de Mamirauá.">
 <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -29,62 +29,58 @@
 <main id="contenu">
 <!-- 2. HERO -->
 <section class="hero">
-  <img class="hero__img" src="img/hero-fleuve.jpg" alt="Une pirogue traverse un bras du fleuve au coucher du soleil" width="2200" height="1467" fetchpriority="high">
+  <img class="hero__img" src="img/hero-fleuve.jpg" alt="Une pirogue traverse le fleuve au coucher du soleil" width="2200" height="1467" fetchpriority="high">
   <div class="hero__in">
-    <p class="hero__coord">03°06′S · 60°01′O · Départ de Manaus</p>
-    <h1>Remonter<br>l'Amazonie,<br><em>pas la survoler.</em></h1>
-    <p class="hero__lead">Deux expéditions de 10 et 12 jours sur le Rio Negro et le Solimões, à bord d'un bateau de 6 cabines. Six à huit voyageurs, un guide naturaliste, un pilote né sur le fleuve.</p>
+    <p class="hero__coord">03°06′S · 60°01′O — Départ de Manaus</p>
+    <h1>Remonter l'Amazonie,<br><em>pas la survoler.</em></h1>
     <div class="hero__actions">
       <a href="#expeditions" class="btn">Voir les deux expéditions</a>
       <a href="#contact" class="link">Parler à un guide →</a>
     </div>
   </div>
   <ul class="hero__facts" aria-label="En bref">
-    <li><b>6</b> cabines à bord</li>
-    <li><b>8</b> voyageurs au maximum</li>
-    <li><b>1 400</b> km de fleuve parcourus</li>
+    <li><b>6</b>cabines</li>
+    <li><b>8</b>voyageurs max.</li>
+    <li><b>1 400</b>km de fleuve</li>
   </ul>
 </section>
+
+<div class="marquee" aria-hidden="true"><div class="marquee__track">
+  <span>Rio Negro</span><span>Anavilhanas</span><span>Solimões</span><span>Mamirauá</span><span>Novo Airão</span><span>Parc du Jaú</span><span>Manaus</span>
+  <span>Rio Negro</span><span>Anavilhanas</span><span>Solimões</span><span>Mamirauá</span><span>Novo Airão</span><span>Parc du Jaú</span><span>Manaus</span>
+</div></div>
 
 <!-- 3. CIRCUIT 1 | CIRCUIT 2 -->
 <section class="circuits" id="expeditions" aria-labelledby="t-circuits">
   <header class="sec-head">
     <p class="kicker">Les expéditions</p>
-    <h2 id="t-circuits">Deux fleuves. Deux façons de voir la forêt.</h2>
+    <h2 id="t-circuits">Deux fleuves.<br>Deux voyages.</h2>
   </header>
   <div class="circuits__grid">
-    <article class="circuit">
-      <div class="circuit__media"><img src="img/anavilhanas.jpg" alt="Pirogue sur les eaux noires et calmes du Rio Negro, bordées de forêt" width="1400" height="788" loading="lazy"><span class="circuit__num">01</span></div>
-      <div class="circuit__body">
-        <p class="circuit__where">Brésil · Rio Negro</p>
-        <h3>Anavilhanas, l'archipel noir</h3>
-        <p>Quatre cents îles posées sur une eau couleur de thé. On navigue entre les chenaux, on dort au mouillage et on part à l'aube en pirogue à la rencontre des dauphins roses.</p>
-        <dl class="spec">
-          <div><dt>Durée</dt><dd>10 jours</dd></div>
-          <div><dt>Groupe</dt><dd>6 voyageurs</dd></div>
-          <div><dt>Effort</dt><dd><span class="dots" aria-label="2 sur 4">●●○○</span></dd></div>
-          <div><dt>Saison</dt><dd>Déc. → juin</dd></div>
-        </dl>
-        <div class="circuit__foot">
-          <p class="price"><small>à partir de</small> 5 450 €</p>
+    <article class="poster">
+      <img src="img/anavilhanas.jpg" alt="Pirogue sur les eaux noires du Rio Negro, bordées de forêt" width="1400" height="788" loading="lazy">
+      <span class="poster__num">01</span>
+      <div class="poster__body">
+        <p class="poster__where">Brésil · Rio Negro</p>
+        <h3>Anavilhanas,<br>l'archipel noir</h3>
+        <p class="poster__pitch">400 îles sur une eau couleur de thé, les dauphins roses à l'aube.</p>
+        <ul class="chips"><li>10 jours</li><li>6 voyageurs</li><li>Effort ●●○○</li><li>Déc. → juin</li></ul>
+        <div class="poster__foot">
+          <p class="price"><small>à partir de</small>5 450 €</p>
           <a href="#contact" class="btn" data-circuit="anavilhanas">Demander le carnet</a>
         </div>
       </div>
     </article>
-    <article class="circuit">
-      <div class="circuit__media"><img src="img/mamiraua.jpg" alt="Arbre couvert d'épiphytes, les racines dans l'eau de la forêt inondée" width="1400" height="2114" loading="lazy"><span class="circuit__num">02</span></div>
-      <div class="circuit__body">
-        <p class="circuit__where">Brésil · Solimões</p>
-        <h3>Mamirauá, la forêt inondée</h3>
-        <p>Six mois par an, la forêt est sous dix mètres d'eau. On la traverse en canoë à hauteur des cimes, avec les familles riveraines qui gèrent la réserve, à la recherche des singes uakari.</p>
-        <dl class="spec">
-          <div><dt>Durée</dt><dd>12 jours</dd></div>
-          <div><dt>Groupe</dt><dd>8 voyageurs</dd></div>
-          <div><dt>Effort</dt><dd><span class="dots" aria-label="3 sur 4">●●●○</span></dd></div>
-          <div><dt>Saison</dt><dd>Mars → juil.</dd></div>
-        </dl>
-        <div class="circuit__foot">
-          <p class="price"><small>à partir de</small> 6 250 €</p>
+    <article class="poster">
+      <img src="img/mamiraua.jpg" alt="Arbre couvert d'épiphytes dans la forêt inondée" width="1400" height="2114" loading="lazy">
+      <span class="poster__num">02</span>
+      <div class="poster__body">
+        <p class="poster__where">Brésil · Solimões</p>
+        <h3>Mamirauá,<br>la forêt inondée</h3>
+        <p class="poster__pitch">En canoë à hauteur des cimes, sur les traces du singe uakari.</p>
+        <ul class="chips"><li>12 jours</li><li>8 voyageurs</li><li>Effort ●●●○</li><li>Mars → juil.</li></ul>
+        <div class="poster__foot">
+          <p class="price"><small>à partir de</small>6 250 €</p>
           <a href="#contact" class="btn" data-circuit="mamiraua">Demander le carnet</a>
         </div>
       </div>
@@ -94,65 +90,69 @@
 
 <!-- 4. ADN : À BORD -->
 <section class="bord" id="a-bord" aria-labelledby="t-bord">
-  <div class="bord__text">
-    <p class="kicker kicker--light">Notre façon de voyager</p>
-    <h2 id="t-bord">Le bateau, c'est la maison.</h2>
-    <p>Pas d'hôtel à changer tous les deux jours. Le <em>Curupira</em>, un bateau régional en bois de 22 mètres, avance avec vous. Six cabines, un pont-hamac, une cuisinière de Novo Airão et une pirogue à moteur pour les sorties.</p>
-    <ol class="bord__list">
-      <li><b>Un guide naturaliste francophone</b> du premier au dernier jour.</li>
-      <li><b>Un pilote riverain</b> qui lit le fleuve mieux que n'importe quelle carte.</li>
-      <li><b>12 % du prix</b> reversé aux communautés qui nous accueillent.</li>
-    </ol>
+  <div class="bord__head">
+    <p class="kicker">Notre façon de voyager</p>
+    <h2 id="t-bord">Le bateau,<br><em>c'est la maison.</em></h2>
+    <p>Le <i>Curupira</i>, 22 mètres de bois, 6 cabines, un pont-hamac. Il avance avec vous, kilomètre après kilomètre.</p>
   </div>
-  <figure class="bord__fig">
-    <img src="img/communaute.jpg" alt="Maisons sur pilotis au bord du fleuve, une pirogue passe" width="1400" height="933" loading="lazy">
-    <figcaption>Comunidade de Tumbira, rive gauche du Rio Negro, km 62.</figcaption>
-  </figure>
-  <div class="river" aria-label="Itinéraire type sur le Rio Negro">
-    <svg viewBox="0 0 1200 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 30 C120 6 220 54 340 30 S560 6 680 30 S900 54 1020 30 S1160 10 1200 24"/></svg>
-    <ol>
-      <li><span>km 0</span>Manaus</li>
-      <li><span>km 62</span>Tumbira</li>
-      <li><span>km 110</span>Anavilhanas</li>
-      <li><span>km 180</span>Novo Airão</li>
-      <li><span>km 290</span>Parc du Jaú</li>
-    </ol>
-  </div>
+  <ol class="voyage" aria-label="Itinéraire type sur le Rio Negro">
+    <li><img src="https://images.unsplash.com/photo-1774453262743-451850856acf?auto=format&fit=crop&w=900&q=75" alt="Bateau régional à étages sur le fleuve" loading="lazy"><span><b>km 0</b>Manaus</span></li>
+    <li><img src="img/communaute.jpg" alt="Maisons sur pilotis au bord du fleuve" loading="lazy"><span><b>km 62</b>Tumbira</span></li>
+    <li><img src="https://images.unsplash.com/photo-1718487829635-de4ccb68474b?auto=format&fit=crop&w=900&q=75" alt="Vue depuis la proue d'une pirogue verte et jaune" loading="lazy"><span><b>km 110</b>Anavilhanas</span></li>
+    <li><img src="https://images.unsplash.com/photo-1588837687759-11cb985d88af?auto=format&fit=crop&w=900&q=75" alt="Maisons flottantes au toit de palmes" loading="lazy"><span><b>km 180</b>Novo Airão</span></li>
+    <li><img src="https://images.unsplash.com/photo-1769794305664-cfb57957246f?auto=format&fit=crop&w=900&q=75" alt="Rivière étroite dans la forêt dense" loading="lazy"><span><b>km 290</b>Parc du Jaú</span></li>
+  </ol>
+  <ul class="trio">
+    <li><b>01</b>Un guide naturaliste francophone, du premier au dernier jour.</li>
+    <li><b>02</b>Un pilote riverain qui lit le fleuve mieux qu'une carte.</li>
+    <li><b>03</b>12 % du prix reversé aux communautés qui nous accueillent.</li>
+  </ul>
+</section>
+
+<!-- Galerie -->
+<section class="mosaic" aria-label="Instants du voyage">
+  <figure class="m1"><img src="https://images.unsplash.com/photo-1724521446460-36a80dc05803?auto=format&fit=crop&w=1000&q=75" alt="Voyageurs assis sur le pont d'un bateau en bois" loading="lazy"></figure>
+  <figure class="m2"><img src="https://images.unsplash.com/photo-1727900420525-239d90c53e0d?auto=format&fit=crop&w=1000&q=75" alt="Silhouettes de singes sur une branche" loading="lazy"></figure>
+  <figure class="m3"><img src="img/meandre.jpg" alt="Méandres du fleuve vus d'avion" loading="lazy"></figure>
+  <figure class="m4"><img src="https://images.unsplash.com/photo-1547150284-b0942611ac7f?auto=format&fit=crop&w=1000&q=75" alt="Bateau au loin sur l'eau, à l'heure dorée" loading="lazy"></figure>
+  <figure class="m5"><img src="https://images.unsplash.com/photo-1769794142275-ed099e69b59b?auto=format&fit=crop&w=1000&q=75" alt="Fleuve bordé de forêt sous un ciel d'orage" loading="lazy"></figure>
 </section>
 
 <!-- 4 (+1). RÉASSURANCE + CONTACT -->
 <section class="confiance" id="confiance" aria-labelledby="t-conf">
-  <header class="sec-head">
-    <p class="kicker">Partir tranquille</p>
-    <h2 id="t-conf">Loin de tout, jamais seul.</h2>
-  </header>
+  <h2 id="t-conf">Loin de tout,<br>jamais seul.</h2>
   <ul class="garanties">
-    <li><b>Téléphone satellite</b><span>à bord, joignable 24 h/24 depuis la France.</span></li>
-    <li><b>Évacuation sanitaire</b><span>incluse dans l'assurance, hydravion depuis Manaus en moins de 3 h.</span></li>
-    <li><b>Garantie APST</b><span>vos acomptes sont protégés, même en cas de défaillance.</span></li>
-    <li><b>Départ garanti</b><span>dès 4 inscrits, ou remboursement intégral.</span></li>
+    <li><b>24 h/24</b>Téléphone satellite</li>
+    <li><b>&lt; 3 h</b>Évacuation en hydravion</li>
+    <li><b>APST</b>Vos acomptes protégés</li>
+    <li><b>dès 4</b>Départ garanti</li>
   </ul>
-  <div class="avis-contact">
-    <blockquote class="avis">
-      <p>« Le troisième soir, le pilote a coupé le moteur au milieu des îles. Plus personne n'a parlé pendant une heure. C'est ce silence que je suis venue chercher. »</p>
-      <footer>Anne-Sophie, 44 ans, Anavilhanas, mars 2026</footer>
-    </blockquote>
-    <form class="form" id="contact" aria-labelledby="t-form">
-      <h3 id="t-form">Recevoir le carnet de route</h3>
-      <p class="form__hint">Programme jour par jour, dates 2027 et prix détaillés. Un guide vous rappelle sous 48 h.</p>
-      <fieldset>
-        <legend>Quelle expédition ?</legend>
-        <label><input type="radio" name="circuit" value="anavilhanas" checked> Anavilhanas, 10 j</label>
-        <label><input type="radio" name="circuit" value="mamiraua"> Mamirauá, 12 j</label>
-        <label><input type="radio" name="circuit" value="hesite"> J'hésite encore</label>
-      </fieldset>
-      <label class="field"><span>Prénom et nom</span><input type="text" name="nom" autocomplete="name" required></label>
-      <label class="field"><span>E-mail</span><input type="email" name="email" autocomplete="email" required></label>
-      <label class="field"><span>Téléphone</span><input type="tel" name="tel" autocomplete="tel"></label>
-      <button type="submit" class="btn btn--full">Recevoir le carnet</button>
-      <p class="form__ok" role="status" hidden>Merci. Le carnet de route arrive dans votre boîte mail.</p>
-    </form>
-  </div>
+</section>
+
+<section class="avis" aria-label="Témoignage">
+  <img src="https://images.unsplash.com/photo-1750605078112-463abc48b500?auto=format&fit=crop&w=2000&q=75" alt="Lune qui se lève sur les bateaux au crépuscule" loading="lazy">
+  <blockquote>
+    <p>« Le pilote a coupé le moteur au milieu des îles. Plus personne n'a parlé pendant une heure. »</p>
+    <footer>Anne-Sophie, 44 ans · Anavilhanas, mars 2026</footer>
+  </blockquote>
+</section>
+
+<section class="contact" aria-labelledby="t-form">
+  <figure class="contact__img"><img src="https://images.unsplash.com/photo-1649681357620-54170d946bb0?auto=format&fit=crop&w=1200&q=75" alt="Homme seul dans une pirogue près d'un ponton" loading="lazy"></figure>
+  <form class="form" id="contact">
+    <p class="kicker">Carnet de route</p>
+    <h3 id="t-form">Recevez le programme jour par jour</h3>
+    <fieldset>
+      <legend class="sr">Quelle expédition ?</legend>
+      <label><input type="radio" name="circuit" value="anavilhanas" checked><span>Anavilhanas · 10 j</span></label>
+      <label><input type="radio" name="circuit" value="mamiraua"><span>Mamirauá · 12 j</span></label>
+    </fieldset>
+    <label class="field"><span>Prénom et nom</span><input type="text" name="nom" autocomplete="name" required></label>
+    <label class="field"><span>E-mail</span><input type="email" name="email" autocomplete="email" required></label>
+    <label class="field"><span>Téléphone</span><input type="tel" name="tel" autocomplete="tel"></label>
+    <button type="submit" class="btn btn--full">Recevoir le carnet</button>
+    <p class="form__ok" role="status" hidden>Merci. Le carnet de route arrive dans votre boîte mail.</p>
+  </form>
 </section>
 </main>
 
@@ -172,13 +172,13 @@
     <h4>L'agence</h4>
     <a href="#a-bord">Notre façon de voyager</a>
     <a href="#confiance">Garanties et assurance</a>
-    <a href="#confiance">Engagement 12 %</a>
+    <a href="#a-bord">Engagement 12 %</a>
   </div>
   <div class="foot__col">
     <h4>Contact</h4>
     <p>12 rue des Bateliers, 44000 Nantes<br><a href="tel:+33240000000">02 40 00 00 00</a><br><a href="mailto:bonjour@selvabrava.fr">bonjour@selvabrava.fr</a></p>
   </div>
-  <p class="foot__legal">© 2026 SELVA BRAVA, marque fictive · Projet pédagogique ISEFAC, MBA Marketing Digital · Immatriculation Atout France IM000000000 (fictive) · Photos Unsplash : Anthony Bringas, gustavo nacht, Rohit Tandon.</p>
+  <p class="foot__legal">© 2026 SELVA BRAVA, marque fictive · Projet pédagogique ISEFAC, MBA Marketing Digital · Photos Unsplash : Anthony Bringas, Rohit Tandon, Italo Guimas, Mark Kuiper, Deb Dowd, Daniel Tischer, Dylan Shaw, Vinicius Löw, Tadeu Jnr, Thiago Rosa.</p>
 </footer>
 <script src="script.js"></script>
 </body>
